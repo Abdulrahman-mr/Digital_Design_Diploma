@@ -1,0 +1,205 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/
+T_opt
+!s110 1770317532
+V>?T?OiHbdUUMC;?S4XSO=2
+04 3 4 work alu fast 0
+Z1 04 2 4 work p6 fast 0
+=1-088fc3281056-6984e6dc-a-75f4
+Z2 !s124 OEM100
+Z3 o-quiet -auto_acc_if_foreign -work work
+Z4 tCvgOpt 0
+n@_opt
+Z5 OL;O;2021.1;73
+T_opt1
+!s110 1770310951
+VNKe2GHmJK:daf3j[A_ZgQ0
+04 2 4 work p5 fast 0
+=1-088fc3281056-6984cd27-7e-4cc0
+R2
+R3
+R4
+n@_opt1
+R5
+dD:/
+T_opt2
+!s110 1770317483
+V;>BBTM_hhg?DFFUSnZOhW0
+R1
+=1-088fc3281056-6984e6aa-349-773c
+R2
+R3
+R4
+n@_opt2
+R5
+dD:/
+valu
+Z6 !s110 1770317458
+!i10b 1
+!s100 bUE^2KA96dKR4;zbDEeh;2
+I>Se7X6J@hO[2M6Hlnj_N=1
+Z7 dD:/Digital_Design/Week1/Assignment
+w1770317306
+8D:/Digital_Design/Week1/Assignment/ALU.v
+FD:/Digital_Design/Week1/Assignment/ALU.v
+!i122 9
+L0 1 14
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z10 !s108 1770317458.000000
+!s107 D:/Digital_Design/Week1/Assignment/ALU.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Digital_Design/Week1/Assignment/ALU.v|
+!i113 0
+Z11 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R4
+vblock1
+!s110 1770297940
+!i10b 1
+!s100 JmnFP_0QnNZ6^aLN=4g`K1
+IRIoiTkkXcR;o3`X8``RQ;0
+R7
+w1770297810
+8D:/Digital_Design/Week1/Assignment/part1.v
+FD:/Digital_Design/Week1/Assignment/part1.v
+!i122 0
+L0 1 10
+R8
+R9
+r1
+!s85 0
+31
+!s108 1770297940.000000
+!s107 D:/Digital_Design/Week1/Assignment/part1.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Digital_Design/Week1/Assignment/part1.v|
+!i113 0
+R11
+R4
+vp2
+!s110 1770302312
+!i10b 1
+!s100 k6Rg86zknAXXgRZgz?eRS2
+I3GEEh0Ta9mQ89hiElih^G1
+R7
+w1770301407
+8D:/Digital_Design/Week1/Assignment/part2.v
+FD:/Digital_Design/Week1/Assignment/part2.v
+!i122 2
+L0 1 18
+R8
+R9
+r1
+!s85 0
+31
+!s108 1770302311.000000
+!s107 D:/Digital_Design/Week1/Assignment/part2.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Digital_Design/Week1/Assignment/part2.v|
+!i113 0
+R11
+R4
+vp3
+!s110 1770303729
+!i10b 1
+!s100 d^fchJTe`lU`kdQ5cZaM:0
+ImjY]NIBV65NdMPO<2P5[I3
+R7
+w1770303336
+8D:/Digital_Design/Week1/Assignment/part3.v
+FD:/Digital_Design/Week1/Assignment/part3.v
+!i122 4
+L0 1 5
+R8
+R9
+r1
+!s85 0
+31
+!s108 1770303729.000000
+!s107 D:/Digital_Design/Week1/Assignment/part3.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Digital_Design/Week1/Assignment/part3.v|
+!i113 0
+R11
+R4
+vp4
+!s110 1770307803
+!i10b 1
+!s100 >MTX;`6TEg9PIiNOQ>WO?3
+I]3^OA?GkiF]zImNFT:zmo0
+R7
+w1770307723
+8D:/Digital_Design/Week1/Assignment/part4.v
+FD:/Digital_Design/Week1/Assignment/part4.v
+!i122 5
+L0 1 8
+R8
+R9
+r1
+!s85 0
+31
+!s108 1770307802.000000
+!s107 D:/Digital_Design/Week1/Assignment/part4.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Digital_Design/Week1/Assignment/part4.v|
+!i113 0
+R11
+R4
+vp5
+!s110 1770310935
+!i10b 1
+!s100 RfAMHPi]_F0>zCnQa4BjE2
+Ii[2MOPKnK2:QJz`a]AVe63
+R7
+w1770310928
+8D:/Digital_Design/Week1/Assignment/part5.v
+FD:/Digital_Design/Week1/Assignment/part5.v
+!i122 6
+L0 1 7
+R8
+R9
+r1
+!s85 0
+31
+!s108 1770310935.000000
+!s107 D:/Digital_Design/Week1/Assignment/part5.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Digital_Design/Week1/Assignment/part5.v|
+!i113 0
+R11
+R4
+vp6
+R6
+!i10b 1
+!s100 5`0GJ9e9F5WAXWWM^Jom=1
+IBmDM_eG<kUId@C@V?:`_N2
+R7
+w1770317297
+8D:/Digital_Design/Week1/Assignment/part6.v
+FD:/Digital_Design/Week1/Assignment/part6.v
+!i122 10
+L0 1 32
+R8
+R9
+r1
+!s85 0
+31
+R10
+!s107 D:/Digital_Design/Week1/Assignment/part6.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Digital_Design/Week1/Assignment/part6.v|
+!i113 0
+R11
+R4

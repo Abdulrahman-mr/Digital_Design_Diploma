@@ -1,0 +1,29 @@
+D:/Digital_Design/Week1/Assignment/part6.v {1 {vlog -work work -vopt -stats=none D:/Digital_Design/Week1/Assignment/part6.v
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module p6
+
+Top level modules:
+	p6
+
+} {} {}} D:/Digital_Design/Week1/Assignment/part2.v {1 {vlog -work work -vopt -stats=none D:/Digital_Design/Week1/Assignment/part2.v
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module p2
+
+Top level modules:
+	p2
+
+} {} {}} D:/Digital_Design/Week1/Assignment/ALU.v {1 {vlog -work work -vopt -stats=none D:/Digital_Design/Week1/Assignment/ALU.v
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module alu
+
+Top level modules:
+	alu
+
+} {} {}} D:/Digital_Design/Week1/Assignment/part5.v {1 {vlog -work work -vopt -stats=none D:/Digital_Design/Week1/Assignment/part5.v
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module p5
+
+Top level modules:
+	p5
+
+} {} {}}
